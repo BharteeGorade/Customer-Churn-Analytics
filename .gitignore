@@ -1,0 +1,11 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Power BI temp/backup files
+*.pbix.bak
+~$*.pbix
+
+# Editor folders
+.vscode/
+.idea/
